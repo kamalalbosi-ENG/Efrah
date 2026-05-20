@@ -2,7 +2,8 @@
 
 **Efrah (أفرح معنا)** هي منصة الفخامة الأولى لتنظيم وإقامة حفلات الزفاف والمناسبات في اليمن. تم تصميم هذا المشروع ليكون الخيار الأول والراقي لربط المستخدمين بنخبة مزودي الخدمات بلمسة واحدة من الرقي.
 
-![Landing Page Screenshot](public/screenshots/landing_page.png)
+![Landing Page White](public/screenshots/white.png)
+![Landing Page Dark](public/screenshots/dark.png)
 
 ## 📋 حول المشروع (About the Project)
 
