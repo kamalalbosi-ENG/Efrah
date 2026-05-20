@@ -1,54 +1,65 @@
-# Efrah - Web Order Management System
+# Efrah (أفرح معنا) - Web Order Management System
 
-Efrah is a powerful and elegant web application built using the [Laravel](https://laravel.com) framework.
+**Efrah (أفرح معنا)** هي منصة الفخامة الأولى لتنظيم وإقامة حفلات الزفاف والمناسبات في اليمن. تم تصميم هذا المشروع ليكون الخيار الأول والراقي لربط المستخدمين بنخبة مزودي الخدمات بلمسة واحدة من الرقي.
 
-## Project Overview
+![Landing Page Screenshot](public/screenshots/landing_page.png)
 
-This project was designed to streamline web order management with a focus on ease of use and performance.
+## 📋 حول المشروع (About the Project)
 
-## Prerequisites
+يهدف المشروع إلى تسهيل عملية التخطيط للمناسبات من خلال منصة متكاملة تجمع كافة الخدمات المطلوبة في مكان واحد، مما يوفر الوقت والجهد ويضمن جودة التنفيذ.
 
-- PHP >= 8.1
-- Composer
+### 🛠️ الخدمات المتوفرة (Services):
+- **قاعات الأفراح**: أرقى صالات الزفاف والمؤتمرات المجهزة بأحدث التقنيات.
+- **الكوش والإضاءة**: تصاميم إبداعية وتنسيقات زهور فريدة لكل مناسبة.
+- **الفنانون والفرق الموسيقية**: مجموعة من ألمع النجوم والفرق الموسيقية لإحياء ليلتكم.
+- **التصوير الاحترافي**: توثيق أجمل لحظات العمر بعدسات أفضل المصورين.
+- **الوجبات والبوفيه**: أشهى المأكولات اليمنية والعالمية المقدمة بأعلى معايير الجودة.
+- **الأمن والحراسة**: فرق أمنية متخصصة لضمان سلامة وخصوصية ضيوفكم.
 
-## Installation
+---
 
-1. Clone the repository:
+## 👨‍💻 حقوق الملكية والمطور (Copyright & Developer)
+
+هذا المشروع خاص وحقوق الملكية محفوظة للمطور:
+
+**كمال حمادي البوسي**  
+**Kamal Homadi Albosi**  
+
+📞 **للتواصل والاستفسار (Contact):**  
+[+967 781933369](https://wa.me/967781933369)
+
+---
+
+## 🚀 التشغيل والتركيب (Installation)
+
+1. **نسخ المشروع**:
    ```bash
    git clone https://github.com/kamalalbosi-ENG/Efrah.git
    ```
 
-2. Install dependencies. You can use the local `composer.phar` (not included in the repository) or your global composer:
+2. **تثبيت الملحقات**:
+   *ملاحظة: ملف `composer.phar` مطلوب لإدارة الملحقات ولكنه غير مدرج في المستودع. تأكد من وجوده في المجلد الرئيسي أو استخدامه عالمياً.*
    ```bash
    php composer.phar install
-   # OR
+   # أو
    composer install
    ```
 
-3. Copy the environment file:
+3. **إعداد البيئة**:
    ```bash
    cp .env.example .env
-   ```
-
-4. Generate the application key:
-   ```bash
    php artisan key:generate
-   ```
-
-5. Run migrations:
-   ```bash
    php artisan migrate
    ```
 
-## Development
-
-Run the development server:
-```bash
-npm install
-npm run dev
-php artisan serve
-```
+4. **التشغيل**:
+   ```bash
+   npm install
+   npm run dev
+   php artisan serve
+   ```
 
 ---
-*Note: `composer.phar` is required for dependency management but is excluded from this repository to follow Git best practices. Ensure you have it in your project root or installed globally.*
+*تم تطوير هذا المشروع باستخدام Laravel بكل فخر.*
+
 

@@ -1,9 +1,15 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "kamalalbosi/efrah",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Efrah (أفرح معنا) - Web Order Management System by Kamal Homadi Albosi",
+    "keywords": ["laravel", "efrah", "order-management", "yemen"],
+    "authors": [
+        {
+            "name": "Kamal Homadi Albosi",
+            "email": "kamal.albosi@gmail.com"
+        }
+    ],
     "license": "MIT",
     "require": {
         "php": "^8.2",
